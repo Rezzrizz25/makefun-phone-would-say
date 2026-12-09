@@ -9,12 +9,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// v2: the phone as the traumatised confidant — at 1% since breakfast, forced
-// to watch TikTok, holding a search history it can never unsee. More specific
-// and more betrayed than v1, but "search history" is a well-worn gag and the
-// 1% joke is the most common phone joke there is, so this is still not final.
+// v3 FINAL: the phone as the injured party with a body — dropped on concrete
+// twice in one week while its human chased a man who replies 'k'. The
+// punchline flips the blame: the human caused the damage, yet the phone
+// carries both the cracked screen and the trust issues. Only a phone could
+// say it.
 const LINE =
-  "I've been at 1% since breakfast and you still opened TikTok — I have seen your search history, and I have no battery left to unsee it.";
+  "You dropped me on concrete twice this week chasing a man who replies 'k' — and somehow I'm the one with the cracked screen and the trust issues.";
 
 function validate(line: string): void {
   // Valid UTF-8: re-encoding must round-trip exactly.
