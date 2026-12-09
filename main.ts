@@ -9,11 +9,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// v1: the phone as the exasperated witness — the human checks it 214 times
-// a day and still loses their keys. The joke lands on the keys, not on the
-// phone's own pain, so this draft is a starting point, not the final line.
+// v2: the phone as the traumatised confidant — at 1% since breakfast, forced
+// to watch TikTok, holding a search history it can never unsee. More specific
+// and more betrayed than v1, but "search history" is a well-worn gag and the
+// 1% joke is the most common phone joke there is, so this is still not final.
 const LINE =
-  "You check me 214 times a day and still ask where your keys are — I live in your hand, genius, and even I don't know.";
+  "I've been at 1% since breakfast and you still opened TikTok — I have seen your search history, and I have no battery left to unsee it.";
 
 function validate(line: string): void {
   // Valid UTF-8: re-encoding must round-trip exactly.
