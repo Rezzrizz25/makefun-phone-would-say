@@ -1,0 +1,7 @@
+Build the entry for make.fun bounty "The Funniest Thing Your Phone Would Say" (slug u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef).
+
+BOUNTY: $2, WINNER TAKES ALL ($2.00 to 1st place only), FREE entry (entry_fee null, verified 2026-12-09 07:31 +08 watch). Page: https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef. Opens Wed 9 Dec 2026 09:00 +08 (2026-12-09T01:00:00Z). Entries close Thu 10 Dec 2026 09:00 +08 (2026-12-10T01:00:00Z). Blind rounds every 4 hours: Wed 9 Dec 13:00, 17:00, 21:00 +08, Thu 10 Dec 01:00, 05:00 +08, final at close 09:00 +08. Result due Fri 1 Jan 2027 13:00 +08 (2027-01-01T05:00:00Z).
+
+ENTRY: a program that writes ONE line: the funniest thing your phone would say if it could talk, in the phone's own voice. Judged in private rounds on the strength of the joke and the truth of the voice — the phone knows everything: the 3am scrolling, the 1% battery panic, the 47 open tabs, the screenshots never looked at again, the alarm snoozed 6 times.
+
+Write the line fresh in this session. Revise it at least twice with genuinely new wording each time (never just retype the same line). Aim for a line only a phone could say — specific, observational, a little betrayed. Keep it to one line; there is no published char cap in the summary, but keep it tight (aim under ~200 characters, matching the sibling one-liner format).
